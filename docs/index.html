@@ -1,19 +1,50 @@
-<div class='mp'>
-<h2 id='Express'>Express</h2>
-<p><code>express</code> - node web framework</p>
+<html>
+	<head>
+		<title>Express - node web framework</title>
+		<style>
+			body {
+		        margin: 0;
+		        font: 14px/1.2 "Lucida Grande", "Helvetica Nueue", Arial, sans-serif;
+				text-align: center;
+		    }
+		    #header {
+		        padding: 15px 40px;
+		        border-bottom: 1px solid #EDEBC9;
+		        background: #FFFAE5 url(http://www.sencha.com/favicon.ico) no-repeat 15px 50%;
+				text-align: left;
+		    }
+		    #container {
+				margin: 0 auto;
+		        padding: 15px 40px;
+				width: 900px;
+		        text-align: left;
+		    }
+			h2 {
+				font-size: 30px;
+			}
+			pre {
+				margin: 20px;
+				padding: 20px;
+				border: 1px solid #eee;
+				color: #222;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="header"><strong>Sencha</strong> labs</div>
+		<div id="container"><div class='mp'>
+<h2 id="Express">Express</h2>
 
-<h2 id="Synopsis">Synopsis</h2>
+<p>Express is a <em>high performance</em> <a href="http://sinatrarb.com">Sinatra</a> inspired web framework for <a href="http://nodejs.org">nodejs</a>.</p>
 
-<pre><code>express [-h|--help] [PATH]
-</code></pre>
+<pre><code>var app = express.createServer();
 
-<h2 id="Description">Description</h2>
-
-<p>Express is a high performance Sinatra-inspired web framework.</p>
-
-<h2 id="Executable-Options">Executable Options</h2>
-
-<pre><code>-h, --help            Display help information
+app.get('/', function(req, res){
+    res.send('Hello World');
+});
 </code></pre>
 
 </div>
+		</div>
+	</body>
+</html>
